@@ -20,34 +20,6 @@
   </a>
 </p>
 
-
-
-</h1>
-<h1 align="center">
-    <details>
-        <summary><img src="https://github.com/user-attachments/assets/fab9acbb-e9c3-4e6c-9f1d-a033e8ee5299" alt="left gif" style="display: inline-block; margin-right: 50px; vertical-align: middle; width: 90px; border-radius: 15px;" /></summary>
-        (something in the process of being studied(improving my knowledge))
-    </details>
-    </span>
-</h1>
-
-
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=unmakame&theme=dark)](https://git.io/streak-stats)
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=unmakame&theme=dark" alt="GitHub Streak" />
-  </a>
-</p>
-
-
-<p align="right">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=unmakame&theme=dark" alt="GitHub Streak" />
-  </a>
-</p>
-
-
 <h2 align="center">Мои проекты</h2>
 
 <p align="center">
@@ -93,6 +65,35 @@
     </td>
   </tr>
 </table>
+
+
+
+</h1>
+<h1 align="center">
+    <details>
+        <summary><img src="https://github.com/user-attachments/assets/fab9acbb-e9c3-4e6c-9f1d-a033e8ee5299" alt="left gif" style="display: inline-block; margin-right: 50px; vertical-align: middle; width: 90px; border-radius: 15px;" /></summary>
+        (something in the process of being studied(improving my knowledge))
+    </details>
+    </span>
+</h1>
+
+
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=unmakame&theme=dark)](https://git.io/streak-stats)
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com/?user=unmakame&theme=dark" alt="GitHub Streak" />
+  </a>
+</p>
+
+
+<p align="right">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com/?user=unmakame&theme=dark" alt="GitHub Streak" />
+  </a>
+</p>
+
+
 
 ![<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/90f27980-b765-421e-bf10-dfed71a0422d" />
 ](https://komarev.com/ghpvc/?username=unmakame&color=gray)
